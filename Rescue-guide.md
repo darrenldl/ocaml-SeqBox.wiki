@@ -14,7 +14,7 @@ You **should avoid** hooking the device onto systems which are configured to aut
 
 You **should avoid** any read or write operations as much as you can.
 
-## Deteriorating storage device hardware (HDD, SSD, USB thumb drive)
+## Deteriorating storage device hardware (e.g. HDD, SSD, USB thumb drive, SD card)
 Osbx rescue mode only does a linear scanning of the file/device, thus you **MUST AVOID** using osbx rescue directly on your device, as this is likely to reduce the amount of data you can recover from an already failing storage device.
 
 Algorithms used in the specialised tools such as ddrescue aim to extract as much data at sector level as possible with the possibility of bad sectors in mind.
@@ -34,7 +34,7 @@ At this point if you are only interested in sbx container data, then you can jus
 
 ```
 # mkdir rescued_data
-# osbx disk.img rescued_data osbx_logfile
+# osbx rescue disk.img rescued_data osbx_logfile
 ```
 
 All found sbx container data will be stored in rescued_data folder, and the filename will be the UID of the container.
