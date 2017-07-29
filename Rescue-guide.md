@@ -30,7 +30,7 @@ We will use ddrescue in this example, you may use other tools of similar purpose
 
 This yields disk.img which contains the (partial) mirror image of the disk(or storage device).
 
-At this point if you are only interested in sbx container data, then you can just start osbx rescue mode
+Then you can just start osbx rescue mode
 
 ```
 # mkdir rescued_data
