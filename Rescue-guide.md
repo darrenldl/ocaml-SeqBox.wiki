@@ -4,6 +4,11 @@ Please note that this page is written to the best of the author's or contributor
 
 You should favour assessments/opinions from experts of said field over this Wiki.
 
+All commands here assume you have are logged in as root, prepend sudo if you are on systems with restricted root access(e.g. Ubuntu).
+
+# **If your data is absolutely irreplaceable, seek professional help**
+Anything you do yourself is likely to worsen the situation, it is mostly the case that you try to get as much data out as possible before everything completely fails.
+
 ## Precautions for all cases
 You **should avoid** hooking the device onto systems which are configured to automatically mount the file system, especially ones that also try to fix the file system.
 
@@ -17,8 +22,25 @@ Algorithms used in the specialised tools such as ddrescue aim to extract as much
 In case of device already starting to fail, use tools specifically designed to maximise recovery of raw disk data first(e.g. ddrescue) to retrieve a (partial) disk mirror image in form of an image file(usually stored using the .img extension).
 
 In the following example, we will assume the failing device is recognised as /dev/sdb by the system.
-#### First step - recovery raw image
+
 We will use ddrescue in this example, you may use other tools of similar purposes.
 ```
-sudo 
+# ddrescue /dev/sdb disk.img logfile
+```
+
+This yields disk.img which contains the (partial) mirror image of the disk(or storage device).
+
+At this point if you are only interested in sbx container data, then you can just start osbx rescue mode
+
+```
+# mkdir rescued_data
+# osbx disk.img rescued_data osbx_logfile
+```
+
+All found sbx container data will be stored in rescued_data folder, and the filename will be the UID of the container.
+
+You then may decode them one by one using osbx to retrieve your file
+
+```
+# osbx decode rescued_data/SOMEUID
 ```
