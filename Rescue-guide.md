@@ -44,3 +44,21 @@ You then may decode them one by one using osbx to retrieve your file
 ```
 # osbx decode rescued_data/SOMEUID
 ```
+
+## Unintentional reformatting
+Given that the partition is not mounted, and the hardware is in good condition.
+
+Then you can choose to use osbx to rescue directly from the device.
+
+We will assume the system recognises the disk as /dev/sdb.
+
+```
+# mkdir rescued_data
+# osbx rescue /dev/sdb rescued_data osbx_logfile
+```
+
+Then you can decode the data
+
+```
+# osbx decode rescued_data/SOMEUID
+```
