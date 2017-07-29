@@ -2,7 +2,7 @@ This page provides guidance on creating backups for different level of robustnes
 
 Please note that this page is written to the best of the author's or contributors' knowledge, who may not be data recovery professionals, thus please only treat this as a general guidance.
 
-All commands can be run in normal users.
+All commands can be run as normal users.
 
 ## Casual backup
 Below is a simple encoding done using osbx
