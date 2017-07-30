@@ -4,7 +4,7 @@ Please note that this page is written to the best of the author's or contributor
 
 You should favour assessments/opinions from experts of said field over this Wiki.
 
-All commands here assume you have are logged in as root, prepend sudo if you are on systems with restricted root access(e.g. Ubuntu).
+All commands here assume you are logged in as root, prepend sudo if you are on systems with restricted root access(e.g. Ubuntu).
 
 # **If your data is absolutely irreplaceable, seek professional help**
 Anything you do yourself is likely to worsen the situation, it is mostly the case that you try to get as much data out as possible before everything completely fails.
