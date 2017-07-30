@@ -46,9 +46,7 @@ You then may decode them one by one using osbx to retrieve your file
 ```
 
 ## Unintentional reformatting
-Given that the partition is not mounted, and the hardware is in good condition.
-
-Then you can choose to use osbx to rescue directly from the device.
+Given that the partition is not mounted, and the hardware is in good condition, you may choose to use osbx to rescue directly from the device.
 
 We will assume the system recognises the disk as /dev/sdb.
 
