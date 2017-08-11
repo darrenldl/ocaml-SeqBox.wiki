@@ -1,6 +1,8 @@
 ## How stable/reliable is osbx?
 As reliable as the author expects from a backup software - the author uses it for practically all local backups.
 
+That also means there should be no "gotchas" when you use osbx with any combination of flags/options for all commands.
+
 ## Is osbx compatible with the official SeqBox(denoted as official-sbx)?
 Yes.
 
