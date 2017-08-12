@@ -4,10 +4,14 @@ As reliable as the author expects from a backup software - the author uses it fo
 That also means there should be no "gotchas" when you use osbx with any combination of flags/options for all commands.
 
 ## Is osbx compatible with the official SeqBox(denoted as official-sbx)?
-Yes.
+Mostly yes.
+
+TL;DR : If you stick with the default hash(SHA256), then yes.
 
 #### For encoding and decoding
-If file is encoded in either osbx or official-sbx, then the resulting sbx container is fully decodable in both osbx and official-osbx.
+If file is encoded in either osbx(using default - SHA256) or official-sbx, then the resulting sbx container is fully decodable in both osbx and official-sbx.
+
+If file is enocded in osbx using other hashes, then the final file cannot be hashed by official-sbx to check for integrity, but still decodes successfully.
 
 Osbx employs more complicated logic for decoding and can decode sbx container with randomly ordered and/or repeated sbx blocks. Official-sbx requires the sbx container to contain only sequential and non-repeating sbx blocks to successfully decode.
 
