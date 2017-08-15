@@ -1,7 +1,7 @@
-## Osbx encoding
+## Encoding
 
-## Osbx decoding
+## Decoding
 
-## Osbx rescuing
+## Rescuing
 
-## Osbx showing
+## Showing
