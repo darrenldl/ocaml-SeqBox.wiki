@@ -1,2 +1,2 @@
 ## Encoding
-[![asciicast](https://asciinema.org/a/OL6iqABoa7tz0CxoA0mr3crAz.png)](https://asciinema.org/a/OL6iqABoa7tz0CxoA0mr3crAz)
+[![asciicast](https://asciinema.org/a/133331.png)](https://asciinema.org/a/133331)
