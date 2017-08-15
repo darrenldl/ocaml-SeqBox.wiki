@@ -1,7 +1,0 @@
-## Encoding
-
-## Decoding
-
-## Showing
-
-## Rescuing
