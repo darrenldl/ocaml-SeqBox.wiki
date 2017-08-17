@@ -26,4 +26,6 @@ Yes, just copy and paste into same or different folder. Both official-sbx and os
 ## Can I duplicate only the metadata block?
 This may be done under osbx via the rescue mode using the ```only-pick``` option.
 
+You can see the recording [here](https://github.com/darrenldl/ocaml-SeqBox/wiki/Recordings#backup-metadata-block) for the demo.
+
 Otherwise you can just take the first 512/128/4096 bytes off the sbx container using ```head``` or similar commands, and store the extracted bytes as another file.
