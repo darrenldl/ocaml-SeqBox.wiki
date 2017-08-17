@@ -3,7 +3,7 @@ Welcome to the ocaml-SeqBox wiki!
 # Table of Contents
 [Recordings](https://github.com/darrenldl/ocaml-SeqBox/wiki/Recordings)
 
-[Q&A](https://github.com/darrenldl/ocaml-SeqBox/wiki/Q&A)
+[FAQ](https://github.com/darrenldl/ocaml-SeqBox/wiki/FAQ)
 
 [Gotchas](https://github.com/darrenldl/ocaml-SeqBox/wiki/Gotchas)
 
