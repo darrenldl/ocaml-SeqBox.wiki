@@ -1,11 +1,11 @@
 ## Encoding
-[![asciicast](https://asciinema.org/a/133331.png)](https://asciinema.org/a/133331)
+[![asciicast](https://asciinema.org/a/133686.png)](https://asciinema.org/a/133686)
 
 ## Decoding
-[![asciicast](https://asciinema.org/a/133332.png)](https://asciinema.org/a/133332)
+[![asciicast](https://asciinema.org/a/133687.png)](https://asciinema.org/a/133687)
 
 ## Showing
-[![asciicast](https://asciinema.org/a/133333.png)](https://asciinema.org/a/133333)
+[![asciicast](https://asciinema.org/a/133688.png)](https://asciinema.org/a/133688)
 
 ## Rescuing
-[![asciicast](https://asciinema.org/a/133334.png)](https://asciinema.org/a/133334)
+[![asciicast](https://asciinema.org/a/133695.png)](https://asciinema.org/a/133695)
