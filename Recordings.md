@@ -9,3 +9,6 @@
 
 ## Rescuing
 [![asciicast](https://asciinema.org/a/133695.png)](https://asciinema.org/a/133695)
+
+## Backup metadata block
+[![asciicast](https://asciinema.org/a/133718.png)](https://asciinema.org/a/133718)
