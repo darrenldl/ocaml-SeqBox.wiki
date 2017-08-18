@@ -23,9 +23,9 @@ Note that rescuing is a one stage process in osbx(just ```osbx rescue ...```), w
 ## Can I make multiple copies of the sbx container?
 Yes, just copy and paste into same or different folder. Both official-sbx and osbx can rescue the data out.
 
-## Can I duplicate only the metadata block?
+## Can I backup only the metadata block?
 This may be done under osbx via the rescue mode using the ```only-pick``` option.
 
 You can see the recording [here](https://github.com/darrenldl/ocaml-SeqBox/wiki/Recordings#backup-metadata-block) for the demo.
 
-Otherwise you can just take the first 512/128/4096 bytes off the sbx container using ```head``` or similar commands, and store the extracted bytes as another file.
+Otherwise you can just take the first 512/128/4096 bytes of the sbx container using ```head``` or similar commands, and store the extracted bytes as another file.
